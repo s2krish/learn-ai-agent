@@ -9,14 +9,14 @@ Each `dayN/` folder is a complete, runnable snapshot of the code for that day, w
 | Day | Topic | What you build |
 |---|---|---|
 | [Day 1](day1/) | What an agent is, and its four components: model, tools, loop, memory | A tiny agent that can list files, check disk space and tell the time |
+| [Day 2](day2/) | Guardrails: allowlist, blocked secrets, human approval | An agent that can run shell commands, with checks that stop dangerous ones |
+| [Day 3](day3/) | Step limit and error handling: failed commands, crashes, API retries | An agent that recovers from errors instead of crashing |
 
 ## Planned next
 
-- Safer tools: an allowlist, a confirmation before risky commands, `shlex` instead of `shell=True`
-- Error handling: send tool failures back to the model so it can try again
-- Saving history to a file so the agent remembers between runs
-- Planning: have the model write a plan before it acts
-- Observability: log every tool call and result
+- Planning: have the model write a short plan before it starts acting
+- Long-term memory: save useful facts between sessions, not just the current history
+- Observability: log every tool call and result so you can see what it did
 - Evals: test the agent on a fixed set of tasks and score it
 
 ## Requirements
